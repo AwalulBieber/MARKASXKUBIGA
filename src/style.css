@@ -67,12 +67,12 @@ input:focus,select:focus{border-color:#b9956c!important;box-shadow:0 0 0 3px #b9
 
 
 /* Payment dialog: fit the visible mobile viewport and keep change easy to read */
-.payment-backdrop{overflow-y:auto;overscroll-behavior:contain;padding:12px max(14px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
-.payment-modal{width:min(410px,100%);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;align-content:start;margin:auto}
+.payment-backdrop{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;overflow-y:auto;overscroll-behavior:contain;padding: max(12px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.payment-modal{box-sizing:border-box;width:min(410px,100%);max-height:calc(100vh - 28px);max-height:calc(100dvh - max(28px,env(safe-area-inset-top) + env(safe-area-inset-bottom) + 16px));overflow-y:auto;overscroll-behavior:contain;align-content:start;margin:0 auto;flex:0 0 auto}
 .change-preview{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:15px;background:#f1e9dc;border:1px solid #e5d8c6;box-shadow:inset 2px 2px 5px #e1d6c7,inset -2px -2px 5px #fff}
 .change-preview span{font-size:11px;font-weight:700;color:var(--muted)}
 .change-preview strong{font:700 20px 'Playfair Display',serif;color:var(--coffee);text-align:right}
 @media(max-width:760px){
- .payment-backdrop{place-items:center;padding:12px 12px max(12px,env(safe-area-inset-bottom))}
- .payment-modal{width:min(430px,100%);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px - env(safe-area-inset-bottom));padding:22px 20px;gap:11px;border-radius:22px}
+ .payment-backdrop{display:flex;align-items:center;justify-content:flex-start;padding: max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))}
+ .payment-modal{box-sizing:border-box;width:min(430px,100%);max-height:calc(100vh - 24px);max-height:calc(100dvh - max(24px,env(safe-area-inset-top) + env(safe-area-inset-bottom) + 16px));padding:22px 20px;gap:11px;border-radius:22px;margin:0 auto;flex-shrink:0}
 }

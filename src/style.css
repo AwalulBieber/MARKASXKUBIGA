@@ -87,3 +87,9 @@ input:focus,select:focus{border-color:#b9956c!important;box-shadow:0 0 0 3px #b9
  .payment-backdrop{place-items:center!important;padding: max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))!important}
  .payment-modal{margin:auto!important}
 }
+
+
+/* Final mobile modal alignment: center horizontally and vertically in the phone viewport. */
+.payment-backdrop{position:fixed!important;inset:0!important;width:100%!important;height:100vh!important;height:100dvh!important;box-sizing:border-box!important;display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important;place-items:center!important;justify-content:initial!important;align-items:initial!important;overflow-y:auto!important;padding: max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))!important}
+.payment-modal{justify-self:center!important;align-self:center!important;margin:0!important;width:min(430px,100%)!important}
+@media(max-width:760px){.payment-backdrop{display:grid!important;place-items:center!important;justify-content:initial!important;align-items:initial!important}.payment-modal{justify-self:center!important;align-self:center!important;margin:0!important}}

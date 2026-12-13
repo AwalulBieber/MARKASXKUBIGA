@@ -64,3 +64,15 @@ input:focus,select:focus{border-color:#b9956c!important;box-shadow:0 0 0 3px #b9
  .receipt-paper{padding:0!important;box-shadow:none!important;border-radius:0!important}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+
+
+/* Payment dialog: fit the visible mobile viewport and keep change easy to read */
+.payment-backdrop{overflow-y:auto;overscroll-behavior:contain;padding:12px max(14px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.payment-modal{width:min(410px,100%);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:auto;overscroll-behavior:contain;align-content:start;margin:auto}
+.change-preview{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-radius:15px;background:#f1e9dc;border:1px solid #e5d8c6;box-shadow:inset 2px 2px 5px #e1d6c7,inset -2px -2px 5px #fff}
+.change-preview span{font-size:11px;font-weight:700;color:var(--muted)}
+.change-preview strong{font:700 20px 'Playfair Display',serif;color:var(--coffee);text-align:right}
+@media(max-width:760px){
+ .payment-backdrop{place-items:center;padding:12px 12px max(12px,env(safe-area-inset-bottom))}
+ .payment-modal{width:min(430px,100%);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px - env(safe-area-inset-bottom));padding:22px 20px;gap:11px;border-radius:22px}
+}

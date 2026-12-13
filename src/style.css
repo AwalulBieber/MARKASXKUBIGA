@@ -76,3 +76,14 @@ input:focus,select:focus{border-color:#b9956c!important;box-shadow:0 0 0 3px #b9
  .payment-backdrop{display:flex;align-items:center;justify-content:flex-start;padding: max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))}
  .payment-modal{box-sizing:border-box;width:min(430px,100%);max-height:calc(100vh - 24px);max-height:calc(100dvh - max(24px,env(safe-area-inset-top) + env(safe-area-inset-bottom) + 16px));padding:22px 20px;gap:11px;border-radius:22px;margin:0 auto;flex-shrink:0}
 }
+
+
+/* Center payment dialog against the actual phone viewport, not the animated page container. */
+@keyframes mainFadeOnly{from{opacity:0}to{opacity:1}}
+.main{animation:mainFadeOnly .42s ease both!important;transform:none!important}
+.payment-backdrop{position:fixed!important;inset:0!important;width:100%;height:100vh;height:100dvh;box-sizing:border-box;display:grid!important;place-items:center!important;align-content:center!important;overflow-y:auto!important;padding: max(12px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom))!important}
+.payment-modal{margin:auto!important;max-height:calc(100vh - 24px)!important;max-height:calc(100dvh - max(24px,env(safe-area-inset-top) + env(safe-area-inset-bottom)))!important}
+@media(max-width:760px){
+ .payment-backdrop{place-items:center!important;padding: max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))!important}
+ .payment-modal{margin:auto!important}
+}

@@ -127,3 +127,6 @@ th{background:#f7f7f7;color:#666}
 .simple-transaction-info small{font-size:10px;color:#777}
 .transaction-simple>strong{font-size:12px;white-space:nowrap;color:#171717}
 @media(max-width:760px){.content-page{gap:12px}.simple-section{padding:15px}.simple-heading h3{font-size:18px}}
+
+.brand-logo-image{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:cover;border-radius:50%;border:1px solid #111;background:#fff}
+@media(max-width:760px){.brand-logo-image{width:42px;height:42px;flex-basis:42px}}
